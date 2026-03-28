@@ -1,0 +1,21 @@
+# Maven
+/target/
+
+# Ignore .github folder
+.github/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
